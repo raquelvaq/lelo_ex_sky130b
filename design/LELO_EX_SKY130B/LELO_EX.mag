@@ -1,0 +1,80 @@
+magic
+tech sky130B
+timestamp 1769104363
+<< error_s >>
+rect 206 1057 366 1069
+rect 193 1044 379 1057
+rect 193 937 379 950
+rect 206 925 366 937
+rect 206 897 366 909
+rect 193 884 379 897
+rect 193 777 379 790
+rect 206 765 366 777
+<< pwell >>
+rect -93 622 86 887
+rect -93 359 667 622
+<< nmos >>
+rect 206 950 366 1044
+rect 206 790 366 884
+<< psubdiff >>
+rect -49 723 47 843
+rect -49 523 -17 723
+rect 15 523 47 723
+rect -49 403 47 523
+rect 527 723 623 843
+rect 527 523 559 723
+rect 591 523 623 723
+rect 527 403 623 523
+<< psubdiffcont >>
+rect -17 523 15 723
+rect 559 523 591 723
+<< poly >>
+rect 78 967 206 1044
+rect 78 867 83 967
+rect 104 950 206 967
+rect 366 967 494 1044
+rect 366 950 467 967
+rect 104 884 110 950
+rect 462 884 467 950
+rect 104 867 206 884
+rect 78 790 206 867
+rect 366 867 467 884
+rect 488 867 494 967
+rect 366 790 494 867
+<< polycont >>
+rect 83 867 104 967
+rect 467 867 488 967
+<< locali >>
+rect 78 967 110 977
+rect 78 867 83 967
+rect 104 867 110 967
+rect 78 857 110 867
+rect 462 967 494 977
+rect 462 867 467 967
+rect 488 867 494 967
+rect 462 857 494 867
+rect -49 723 47 843
+rect -49 523 -17 723
+rect 15 523 47 723
+rect -49 403 47 523
+rect 527 723 623 843
+rect 527 523 559 723
+rect 591 523 623 723
+rect 527 403 623 523
+<< viali >>
+rect 83 867 104 967
+<< metal1 >>
+rect 78 967 110 1097
+rect 78 867 83 967
+rect 104 867 110 967
+rect 78 737 110 867
+use JNWATR_NCH_4C5F0  JNWATR_NCH_4C5F0_0 ~/pro/aicex/ip/lelo_ex_sky130b/design/JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 0
+box -92 -64 668 464
+<< labels >>
+flabel locali s -49 603 47 643 0 FreeSans 400 0 0 0 JNWATR_NCH_4C5F0_0/B
+port 4 nsew signal bidirectional
+flabel metal1 s 78 897 110 937 0 FreeSans 400 0 0 0 JNWATR_NCH_4C5F0_0/G
+port 2 nsew signal bidirectional
+<< end >>

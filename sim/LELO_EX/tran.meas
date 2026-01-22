@@ -1,0 +1,10 @@
+* Measure LELO_EX
+.control
+
+load {cicname}.raw
+
+echo "MEAS_START"
+meas tran ibns_20u find i(V0) at=5n
+meas tran vgs_m1 find v(IBPS_5U) at=5n
+echo "MEAS_END"
+.endc
